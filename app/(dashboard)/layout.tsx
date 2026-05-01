@@ -56,7 +56,7 @@ export default async function DashboardLayout({
                 rel="noreferrer"
                 className="text-sm text-muted-foreground hover:text-foreground"
               >
-                naijalinks.ng/{profile.username}
+                lynqly.ng/{profile.username}
               </a>
             ) : null}
             <Avatar className="h-8 w-8">

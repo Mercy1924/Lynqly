@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "NaijaLinks — Your link in bio, built for Nigeria",
-    template: "%s · NaijaLinks",
+    default: "Lynqly — Your link in bio, built for Nigeria",
+    template: "%s · Lynqly",
   },
   description:
     "A customisable link-in-bio landing page builder with real-time analytics, built for Nigerian creators. Paid in Naira.",
